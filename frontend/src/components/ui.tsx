@@ -1,13 +1,14 @@
 import type { ReactNode } from "react";
-import { AlertCircle, Check, CircleHelp, Wifi, WifiOff } from "lucide-react";
+import { AlertCircle, Check, CircleHelp, HeartPulse, Wifi, WifiOff } from "lucide-react";
+import { Link } from "react-router-dom";
 import type { SocketStatus } from "../lib/sessionSocket";
 
 export function Brand({ compact = false }: { compact?: boolean }) {
   return (
-    <a className="brand" href="/" aria-label="Signal Care home">
-      <span className="brand-mark" aria-hidden="true">S</span>
+    <Link className="brand" to="/" aria-label="Signal Care home">
+      <span className="brand-mark" aria-hidden="true"><HeartPulse size={21} /></span>
       {!compact && <span className="brand-name">SIGNAL <b>CARE</b></span>}
-    </a>
+    </Link>
   );
 }
 

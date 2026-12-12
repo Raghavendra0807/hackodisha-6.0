@@ -53,6 +53,7 @@ export function DoctorLogin() {
             <p className="small-note">The token is kept in this browser session only. Configure an identity provider before production use.</p>
           </form>
         )}
+        <Link className="text-link clinician-walkthrough-link" to="/demo">Try the standalone walkthrough</Link>
       </main>
       <footer className="login-footer"><Link to="/about">Prototype limitations and privacy</Link><span>Not validated for clinical use</span></footer>
     </div>

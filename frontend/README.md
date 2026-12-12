@@ -2,6 +2,10 @@
 
 The React/Vite app provides a public landing page, a patient-led kiosk, and a doctor workspace backed by the FastAPI API.
 
+## Teammate walkthrough
+
+From `frontend/`, run `npm ci` and `npm run dev`, then open [the synthetic walkthrough](http://localhost:5173/demo). It runs with the frontend alone. Choose a sample symptom, confirm it as the patient, approve a fixed communication message as the doctor, and return to the patient view to request a repeat or acknowledge the message. The walkthrough uses in-memory state and makes no clinical API calls.
+
 ## Run locally
 
 Requirements: Node.js 20 or newer and the backend dependencies described in `backend/README.md`.

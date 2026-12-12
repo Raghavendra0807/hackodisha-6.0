@@ -431,13 +431,11 @@ export function PatientKiosk() {
         <KioskHeader online={online} pending={pending} syncError={syncError} language={language} setLanguage={setLanguage} />
         <main className="kiosk-welcome">
           <div className="welcome-icon"><Heart size={30} /></div>
-          <span className="eyebrow">A PATIENT-LED PROTOTYPE</span>
           <h1>{text.welcome}</h1>
           <p>{text.welcomeText}</p>
           <div className="welcome-privacy"><ShieldCheck size={19} /><div><b>{text.privacy}</b><span>Camera use is optional. Manual input is always available.</span></div></div>
           <button className="button button--primary button--large kiosk-start" onClick={() => navigate("/patient/consent")}>{text.start}<ArrowRight size={20} /></button>
           <DemoNotice />
-          <p className="kiosk-disclaimer">Prototype only. Not validated for clinical use.</p>
         </main>
       </div>
     );

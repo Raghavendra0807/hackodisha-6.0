@@ -4,11 +4,13 @@ import { PatientKiosk } from "./pages/PatientKiosk";
 import { DoctorLogin, DoctorShell } from "./pages/DoctorShell";
 import { DoctorOverview, SessionDirectory, SessionWorkspace, AlertDirectory } from "./pages/DoctorPages";
 import { AboutPage } from "./pages/AboutPage";
+import { ReviewDemo } from "./pages/ReviewDemo";
 
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+      <Route path="/demo" element={<ReviewDemo />} />
       <Route path="/patient/:step?" element={<PatientKiosk />} />
       <Route path="/doctor/login" element={<DoctorLogin />} />
       <Route path="/doctor" element={<DoctorShell />}>
